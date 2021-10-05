@@ -43,18 +43,17 @@ ioslibs/
 ```
 Product Name: sm64ios
 Team: <your team> (If you don't have a team, hit "Add account..." and add your Apple ID)
-Organization Identifier: com.christiankosman
+Organization Identifier: <anything> (ex. com.yourcompany)
 Interface: Storyboard
 Life Cycle: UIKit App Delegate
 Language: Objective-C
 ```
 2. Hit Next and choose a location for this project
 3. Under `Signing & Capabilities`, choose your Team from the Team dropdown
-4. Make sure the bundle identifier is `com.christiankosman.sm64ios`
-5. Click the "i" icon next to "Provisioning Profile Xcode Managed Profile"
-6. Click and drag the paper and gear icon (your .mobileprovision file) into `sm64ex-ios/ios`
-7. Rename this file to `embedded.mobileprovision`
-8. Run the command: `security cms -D -i ios/embedded.mobileprovision > tmp.plist && /usr/libexec/PlistBuddy -x -c 'Print:Entitlements' tmp.plist > sm64ios.entitlements && rm -rf tmp.plist` to create your entitlements file
+4. Click the "i" icon next to "Provisioning Profile Xcode Managed Profile"
+5. Click and drag the paper and gear icon (your .mobileprovision file) into `sm64ex-ios/ios`
+6. Rename this file to `embedded.mobileprovision`
+7. Run the command: `security cms -D -i ios/embedded.mobileprovision > tmp.plist && /usr/libexec/PlistBuddy -x -c 'Print:Entitlements' tmp.plist > sm64ios.entitlements && rm -rf tmp.plist` to create your entitlements file
 
 ### Finally Building sm64ios.ipa
 Run `./build_ios.sh`.  If all went smoothly, there will be no errors and you should see "sm64ios.ipa" in your build folder.  If not, make sure to go over the steps again with the error you received in mind.
