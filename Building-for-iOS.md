@@ -10,7 +10,7 @@ This page will teach you how to build sm64ios.  **Please note that a Mac or MacO
 ### Building SDL2 for iOS
 1. Download SDL2's source code (SDL2-2.x.x.zip under "Source Code"): https://www.libsdl.org/download-2.0.php
 2. Once downloaded and extracted, open `SDL2-2.x.x/Xcode/SDL/SDL.xcodeproj`.  An Xcode window should pop up with the SDL project loaded
-3. Switch your current target to `SDLmain-iOS > Any iOS Device (arm64, armv7)` \
+3. Switch your current target to `SDLmain-iOS > Any iOS Device (arm64, armv7)`
 4. Build by pressing Command + B or by going to "Product > Build"
 5. Switch your current target to `Static Library-iOS > Any iOS Device (arm64, armv7)`
 6. Build by pressing Command + B or by going to "Product > Build"
@@ -21,7 +21,7 @@ This page will teach you how to build sm64ios.  **Please note that a Mac or MacO
 1. Create a working directory, you can call it whatever you want
 2. Inside that directory, create a folder called `ioslibs`.  Inside ioslibs, create a folder called `include` and another called `lib`
 3. Paste `libSDL2.a` and `libSDL2main.a` into `lib`
-4. Navigate back to your `SDL2-2.x.x` folder you downloaded earlier and copy the `include` folder and paste it _inside_ `ioslibs/include`.  Rename it to `SDL2`.
+4. Navigate back to your `SDL2-2.x.x` folder you extracted earlier and copy the `include` folder and paste it _inside_ `ioslibs/include`.  Rename it to `SDL2`.
 5. Your folder structure should look like this:
 ```
 ioslibs/
