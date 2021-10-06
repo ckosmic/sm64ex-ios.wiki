@@ -19,12 +19,12 @@ This page will teach you how to build sm64ios.  **Please note that a Mac or MacO
 
 ### Copying SDL2 Libraries
 1. Create a working directory, you can call it whatever you want
-2. Inside that directory, create a folder called `ioslibs`.  Inside ioslibs, create a folder called `include` and another called `lib`
+2. Inside that directory, create a folder called `ioslib`.  Inside ioslib, create a folder called `include` and another called `lib`
 3. Paste `libSDL2.a` and `libSDL2main.a` into `lib`
-4. Navigate back to your `SDL2-2.x.x` folder you extracted earlier and copy the `include` folder and paste it _inside_ `ioslibs/include`.  Rename it to `SDL2`.
+4. Navigate back to your `SDL2-2.x.x` folder you extracted earlier and copy the `include` folder and paste it _inside_ `ioslib/include`.  Rename it to `SDL2`.
 5. Your folder structure should look like this:
 ```
-ioslibs/
+ioslib/
 ├── include/
 │   ├── SDL2/
 │      └── <All of SDL2's include files>
