@@ -2,7 +2,7 @@ This page will teach you how to build sm64ios.  **Please note that a Mac or MacO
 
 # Prerequisites
 1. Install Xcode through the App Store or [manually](https://developer.apple.com/download/all/?q=xcode).
-2. Open Terminal and install brew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+2. Open Terminal and install homebrew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 3. Install GNU make: `brew install make`
 4. Install gcc@10: `brew install gcc@10`
 5. Install mingw-w64: `brew install mingw-w64`
