@@ -12,7 +12,7 @@ This page will teach you how to build sm64ios.  **Please note that a Mac or MacO
 2. Clone sm64ex-ios and SDL and set up necessary directories:
 ```bash
 git clone https://github.com/ckosmic/sm64ex-ios.git && \
-git clone https://github.com/libsdl-org/SDL.git && \
+git clone https://github.com/libsdl-org/SDL.git SDL2 && \
 mkdir include && \
 cp -a SDL/include include/ && \
 mv include/include include/SDL2
