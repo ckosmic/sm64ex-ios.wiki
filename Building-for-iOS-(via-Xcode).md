@@ -22,10 +22,10 @@ mv include/include include/SDL2
 # Building sm64ios
 1. Place your copy of Super Mario 64 inside `sm64ex-ios` and rename it to `baserom.<version>.z64` (available versions include `us`, `jp`, `eu`)
 2. Run `build_ios.sh` at least once (I'm not sure why this is needed, but "unsupported architecture" errors appear without this step): `cd sm64ex-ios && ./build_ios.sh` \
-2b. (Optional) If you want an app icon, run `./appicon.sh`
-3. Open `sm64ios.xcworkspace` in Xcode (not `sm64ios.xcodeproj`!): `open sm64ios.xcworkspace`
-4. Select sm64ios in the Project navigator and under "Signing & Capabilities", choose your team
-5. Change the bundle identifier to something unique (ex. `com.<yourteam>.sm64ios`)
-6. Set your build target to `sm64ios > <your desired build target>`
-7. Build and run!  If everything went correctly, SDL and sm64ios will build without errors and successfully deploy to a device/simulator.
+3. (Optional) If you want an app icon, run `./appicon.sh`
+4. Open `sm64ios.xcworkspace` in Xcode (not `sm64ios.xcodeproj`!): `open sm64ios.xcworkspace`
+5. Select sm64ios in the Project navigator and under "Signing & Capabilities", choose your team
+6. Change the bundle identifier to something unique (ex. `com.<yourteam>.sm64ios`)
+7. Set your build target to `sm64ios > <your desired build target>`
+8. Build and run!  If everything went correctly, SDL and sm64ios will build without errors and successfully deploy to a device/simulator.
 
