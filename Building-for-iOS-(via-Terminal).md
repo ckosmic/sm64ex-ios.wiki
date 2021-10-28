@@ -6,6 +6,7 @@ This page will teach you how to build sm64ios.  **Please note that a Mac or MacO
 3. Install GNU make: `brew install make`
 4. Install gcc@10: `brew install gcc@10`
 5. Install mingw-w64: `brew install mingw-w64`
+6. If you want an app icon, install imagemagick: `brew install imagemagick`
 
 ### Building SDL2 for iOS
 1. Download SDL2's source code (SDL2-2.x.x.zip under "Source Code"): https://www.libsdl.org/download-2.0.php
@@ -56,7 +57,7 @@ Language: Objective-C
 7. Run the command: `security cms -D -i ios/embedded.mobileprovision > tmp.plist && /usr/libexec/PlistBuddy -x -c 'Print:Entitlements' tmp.plist > sm64ios.entitlements && rm -rf tmp.plist` to create your entitlements file
 
 ### Finally Building sm64ios.ipa
-Run `./build_ios.sh`.  If all went smoothly, there will be no errors and you should see "sm64ios.ipa" in your build folder.  If not, make sure to go over the steps again with the error you received in mind.
+Run `./build_ios.sh`.  If all went smoothly, there will be no errors and you should see "sm64ios.ipa" in your build folder.  If not, make sure to go over the steps again with the error you received in mind.  If you want an app icon, run `./appicon.sh` and rebuild.
 
 ### Deploying to a device
 There are many ways to install an .ipa file to an iOS device.  The easiest way, as you're already using Xcode, is to plug your device in, open Xcode, go to `Window > Devices and Simulators` and drag sm64ios.ipa onto your listed device.  You can also use programs like AltStore to install it as well.  Please note that because of Apple's certificate restrictions, a free Developer certificate will expire in 7 days.  You are completely able to resign your certificate in Xcode and replace embedded.mobileprovision with your new one; rebuild, redeploy and it will work again.  AltStore/AltServer works around this issue by automatically resigning the app every few days if you're near a computer that has AltServer running.
