@@ -6,6 +6,7 @@ This page will teach you how to build sm64ios.  **Please note that a Mac or MacO
 3. Install GNU make: `brew install make`
 4. Install gcc@10: `brew install gcc@10`
 5. Install mingw-w64: `brew install mingw-w64`
+6. If you want an app icon, install imagemagick: `brew install imagemagick`
 
 ### Downloading the project and SDL2
 1. Create a working directory to put project files: `mkdir sm64ios && cd sm64ios`
@@ -21,6 +22,7 @@ mv include/include include/SDL2
 # Building sm64ios
 1. Place your copy of Super Mario 64 inside `sm64ex-ios` and rename it to `baserom.<version>.z64` (available versions include `us`, `jp`, `eu`)
 2. Run `build_ios.sh` at least once (I'm not sure why this is needed, but "unsupported architecture" errors appear without this step): `cd sm64ex-ios && ./build_ios.sh`
+2b. (Optional) If you want an app icon, run `./appicon.sh`
 3. Open `sm64ios.xcworkspace` in Xcode (not `sm64ios.xcodeproj`!): `open sm64ios.xcworkspace`
 4. Select sm64ios in the Project navigator and under "Signing & Capabilities", choose your team
 5. Change the bundle identifier to something unique (ex. `com.<yourteam>.sm64ios`)
