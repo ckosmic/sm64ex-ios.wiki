@@ -26,6 +26,6 @@ mv include/include include/SDL2
 4. Open `sm64ios.xcworkspace` in Xcode (not `sm64ios.xcodeproj`!): `open sm64ios.xcworkspace`
 5. Select sm64ios in the Project navigator and under "Signing & Capabilities", choose your team
 6. Change the bundle identifier to something unique (ex. `com.<yourteam>.sm64ios`)
-7. Set your build target to `sm64ios > <your desired build target>`
+7. Set your build target to `sm64ios > <desired iOS build target>` or `sm64tvos > <desired tvOS build target>` if you're building for Apple TV
 8. Build and run!  If everything went correctly, SDL and sm64ios will build without errors and successfully deploy to a device/simulator.
 
