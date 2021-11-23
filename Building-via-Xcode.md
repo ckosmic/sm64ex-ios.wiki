@@ -1,4 +1,4 @@
-This page will teach you how to build sm64ios.  **Please note that a Mac or MacOS virtual machine is required for this process.**  Please follow each step carefully to get this working correctly.
+This page will teach you how to build sm64ios for iOS and tvOS.  **Please note that a Mac or MacOS virtual machine is required for this process.**  Please follow each step carefully to get this working correctly.
 
 # Prerequisites
 1. Install Xcode through the App Store or [manually](https://developer.apple.com/download/all/?q=xcode).
