@@ -4,7 +4,7 @@ This page will teach you how to build sm64ios for iOS and tvOS.  **Please note t
 1. Install Xcode through the App Store or [manually](https://developer.apple.com/download/all/?q=xcode).
 2. Open Terminal and install homebrew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 3. Install GNU make: `brew install make`
-4. Install gcc@10: `brew install gcc@12`
+4. Install gcc@12: `brew install gcc@12`
 5. Install mingw-w64: `brew install mingw-w64`
 6. If you want an app icon, install imagemagick: `brew install imagemagick`
 
