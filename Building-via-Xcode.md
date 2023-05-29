@@ -6,7 +6,7 @@ This page will teach you how to build sm64ios for iOS and tvOS.  **Please note t
 3. Install GNU make: `brew install make`
 4. Install gcc@12: `brew install gcc@12`
 5. Install mingw-w64: `brew install mingw-w64`
-6. If you want an app icon, install imagemagick: `brew install imagemagick`
+6. (Optional) If you want an app icon, install imagemagick: `brew install imagemagick`
 
 ### Downloading the project and SDL2
 1. Create a working directory to put project files: `mkdir sm64ios && cd sm64ios`
@@ -21,11 +21,10 @@ mv include/include include/SDL2
 
 # Building sm64ios
 1. Place your copy of Super Mario 64 inside `sm64ex-ios` and rename it to `baserom.<version>.z64` (available versions include `us`, `jp`, `eu`)
-2. Run `build_ios.sh` at least once (I'm not sure why this is needed, but "unsupported architecture" errors appear without this step): `cd sm64ex-ios && ./build_ios.sh` \
-3. (Optional) If you want an app icon, run `./appicon.sh`
-4. Open `sm64ios.xcworkspace` in Xcode (not `sm64ios.xcodeproj`!): `open sm64ios.xcworkspace`
-5. Select sm64ios in the Project navigator and under "Signing & Capabilities", choose your team
-6. Change the bundle identifier to something unique (ex. `com.<yourteam>.sm64ios`)
-7. Set your build target to `sm64ios > <desired iOS build target>` or `sm64tvos > <desired tvOS build target>` if you're building for Apple TV
-8. Build and run!  If everything went correctly, SDL and sm64ios will build without errors and successfully deploy to a device/simulator.
+2. (Optional) If you want an app icon, run `./appicon.sh`
+3. Open `sm64ios.xcworkspace` in Xcode (not `sm64ios.xcodeproj`!): `open sm64ios.xcworkspace`
+4. Select sm64ios in the Project navigator and under "Signing & Capabilities", choose your team
+5. Change the bundle identifier to something unique (ex. `com.<yourteam>.sm64ios`)
+6. Set your build target to `sm64ios > <desired iOS build target>` or `sm64tvos > <desired tvOS build target>` if you're building for Apple TV
+7. Build and run!  If everything went correctly, SDL and sm64ios will build without errors and successfully deploy to a device/simulator.
 
